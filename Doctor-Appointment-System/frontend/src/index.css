@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .glass-card {
+        @apply bg-white/80 backdrop-blur-xl border border-white shadow-xl shadow-indigo-100/50 hover:shadow-2xl transition-all duration-300;
+    }
+
+    .status-badge {
+        @apply px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest shadow-sm;
+    }
+
+    .status-PENDING {
+        @apply bg-amber-50 text-amber-600 border border-amber-200;
+    }
+
+    .status-CONFIRMED {
+        @apply bg-blue-50 text-blue-600 border border-blue-200;
+    }
+
+    .status-COMPLETED {
+        @apply bg-emerald-50 text-emerald-600 border border-emerald-200;
+    }
+
+    .status-CANCELLED {
+        @apply bg-rose-50 text-rose-600 border border-rose-200;
+    }
+
+    /* Hide scrollbar for tabs */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+body {
+    @apply bg-[#F4F7FF] text-slate-800;
+    font-family: 'Inter', system-ui, sans-serif;
+}
